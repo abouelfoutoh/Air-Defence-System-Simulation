@@ -1,0 +1,19 @@
+# Visual Studio
+.vs/
+x64/
+Debug/
+Release/
+
+# User-specific files
+*.user
+*.VC.db
+*.VC.opendb
+
+# Build outputs
+*.obj
+*.exe
+*.pdb
+*.ilk
+
+# Visual Studio project files (اختياري)
+*.vcxproj.user
