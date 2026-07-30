@@ -5,16 +5,6 @@ The project transforms a live webcam feed into a military-inspired Heads-Up Disp
 
 ---
 
-## 📸 Preview
-
-> Add screenshots or GIFs here.
-
-| Main HUD | Target Lock |
-|----------|-------------|
-| ![](assets/hud.png) | ![](assets/lock.png) |
-
----
-
 # ✨ Features
 
 ### 🎥 Real-Time Camera
